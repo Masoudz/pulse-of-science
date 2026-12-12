@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Pulse of Science</title>
+<meta name="description" content="Two interactive ways to see how 45 scientific fields were born where older fields met, 1820 to 2026.">
+<meta property="og:title" content="The Pulse of Science">
+<meta property="og:description" content="Two hundred years. Forty-five births. One heartbeat.">
+<meta property="og:image" content="assets/overview.jpg">
+<style>
+@font-face{font-family:"Inter";src:url(assets/fonts/inter-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Fraunces";src:url(assets/fonts/fraunces-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Vazirmatn";src:url(assets/fonts/vazirmatn-wght.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{--sans:"Inter",system-ui,sans-serif;--serif:"Fraunces",Georgia,serif;--m:rgba(226,232,245,.66);--l:rgba(255,255,255,.16)}
+html[lang=fa]{--sans:"Vazirmatn",system-ui,sans-serif;--serif:"Vazirmatn",system-ui,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:#010207 url(assets/overview.jpg) center top/cover no-repeat fixed;color:#f3f5fa;font-family:var(--sans);-webkit-font-smoothing:antialiased;min-height:100vh}
+body::before{content:"";position:fixed;inset:0;background:linear-gradient(180deg,rgba(1,2,7,.55) 0%,rgba(1,2,7,.9) 55%,#010207 100%)}
+main{position:relative;max-width:1120px;margin:0 auto;padding:9vh 24px 60px}
+#lang{position:fixed;top:18px;right:20px;z-index:5;background:rgba(10,12,24,.6);border:1px solid var(--l);color:inherit;border-radius:999px;padding:8px 16px;cursor:pointer;font:14px "Vazirmatn","Inter",sans-serif}
+#lang:hover{border-color:#fff}
+h1{font-family:var(--serif);font-weight:200;font-size:clamp(46px,8vw,112px);line-height:1;margin:0;letter-spacing:-.03em;text-shadow:0 0 80px rgba(255,255,255,.3)}
+html[lang=fa] h1{font-weight:300;letter-spacing:0;line-height:1.3}
+.tg{font-size:clamp(14px,1.6vw,19px);letter-spacing:.16em;text-transform:uppercase;color:#ffe6a8;margin:20px 0 14px}
+html[lang=fa] .tg{letter-spacing:0}
+.lead{font-size:clamp(16px,1.6vw,19px);line-height:1.75;color:#dfe5f2;max-width:62ch;margin:0 0 44px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+a.card{display:block;color:inherit;text-decoration:none;border:1px solid var(--l);border-radius:18px;overflow:hidden;background:rgba(8,10,22,.72);transition:transform .25s,border-color .25s}
+a.card:hover{transform:translateY(-4px);border-color:#fff}
+.card img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover}
+.card div{padding:20px 22px 24px}
+.card small{font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:#ffe6a8}
+html[lang=fa] .card small{letter-spacing:0;font-size:13px}
+.card h2{font-family:var(--serif);font-weight:400;font-size:30px;margin:6px 0 8px}
+.card p{margin:0;font-size:15px;line-height:1.7;color:var(--m)}
+.card b{display:inline-block;margin-top:16px;font-weight:600;font-size:14px;border-bottom:1px solid #fff;padding-bottom:2px}
+.data{margin-top:22px;border:1px solid var(--l);border-radius:18px;background:rgba(8,10,22,.72);padding:22px 24px 26px}
+.data small{font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:#ffe6a8}
+html[lang=fa] .data small{letter-spacing:0;font-size:13px}
+.data h2{font-family:var(--serif);font-weight:400;font-size:26px;margin:6px 0 8px}
+.data p{margin:0 0 16px;font-size:15px;line-height:1.7;color:var(--m);max-width:75ch}
+.dl{display:flex;flex-wrap:wrap;gap:10px}
+.dl a{color:#f3f5fa;text-decoration:none;border:1px solid var(--l);border-radius:999px;padding:9px 18px;font-size:14px}
+.dl a:hover{border-color:#fff;background:rgba(255,255,255,.1)}
+footer{margin-top:44px;font-size:13.5px;line-height:1.8;color:var(--m);max-width:80ch}
+footer a{color:#ffe6a8}
+@media (max-width:800px){.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<button id="lang" type="button"></button>
+<main>
+  <h1 data-t="title"></h1>
+  <div class="tg" data-t="tag"></div>
+  <p class="lead" data-t="lead"></p>
+  <div class="grid">
+    <a class="card" href="ride/"><img src="assets/ride.jpg" alt="" width="1200" height="750"><div><small data-t="k1"></small><h2 data-t="h1"></h2><p data-t="p1"></p><b data-t="go1"></b></div></a>
+    <a class="card" href="map/"><img src="assets/map.jpg" alt="" width="1200" height="750"><div><small data-t="k2"></small><h2 data-t="h2"></h2><p data-t="p2"></p><b data-t="go2"></b></div></a>
+  </div>
+  <section class="data"><small data-t="dk"></small><h2 data-t="dh"></h2><p data-t="dp"></p><div class="dl"><a href="data/fields.csv" download data-t="d1"></a><a href="data/links.csv" download data-t="d2"></a><a href="data/pulse-of-science.json" download data-t="d3"></a><a href="https://github.com/Masoudz/pulse-of-science/tree/main/data" data-t="d4"></a></div></section>
+  <footer><p data-t="note"></p><p data-t="lic"></p><p><span data-t="credit"></span> · <a href="https://t.me/MasoudSharings" target="_blank" rel="noopener">t.me/MasoudSharings</a></p></footer>
+</main>
+<script>
+const T={en:{lang:"فارسی",title:"The Pulse of Science",tag:"Two hundred years. Forty-five births. One heartbeat.",
+lead:"Convergence: older fields meet and a new field is born. Divergence: the new field branches out and feeds later ones. Then it happens again, each time on a wider circle. These two pages show that pulse from 1820 to 2026, starting from nine old disciplines.",
+dk:"The data",dh:"Use the data yourself",dp:"All 54 fields and 114 links as CSV and JSON, in English and Persian, with a note on what the data can and cannot tell you.",d1:"Fields (CSV)",d2:"Links (CSV)",d3:"Everything (JSON)",d4:"Data notes",lic:"Free to use with attribution. Code: MIT License. Data, text and visuals: CC BY 4.0. The music in the ride is not covered by these licenses.",
+k1:"The ride",h1:"Through the inside of science",p1:"A cinematic ride through a horn of flowing light. Every flare is a birth, every birth has its own notes, and a heartbeat speeds up in the busy decades. At the end you can make the next meeting yourself.",go1:"Begin the ride",
+k2:"The map",h2:"Every field, every path",p2:"A calm, readable map with a timeline, filters, the lineage of each field, an essay on the idea, and sources for the dates that were checked.",go2:"Open the map",
+note:"This is a selection, not a census. Birth years are symbolic and the parent links are editorial choices. Both pages run offline from a single file each.",credit:"Idea and direction: Masoud Zamani"},
+fa:{lang:"English",title:"تپش علم",tag:"دویست سال. چهل‌وپنج تولد. یک ضربان.",
+lead:"همگرایی یعنی چند رشته‌ی قدیمی‌تر به هم می‌رسند و رشته‌ای تازه زاده می‌شود. واگرایی یعنی همان رشته‌ی تازه شاخه می‌دهد و در تولد رشته‌های بعدی سهم پیدا می‌کند. بعد همین دوباره تکرار می‌شود، هر بار روی دایره‌ای بزرگ‌تر. این دو صفحه همین تپش را از ۱۸۲۰ تا ۲۰۲۶ نشان می‌دهند و از نُه رشته‌ی کهن شروع می‌کنند.",
+dk:"دادگان",dh:"خودتان از دادگان استفاده کنید",dp:"هر ۵۴ رشته و ۱۱۴ پیوند به شکل CSV و JSON، به انگلیسی و فارسی، همراه با یادداشتی درباره‌ی اینکه این دادگان چه چیزی را نشان می‌دهد و چه چیزی را نه.",d1:"رشته‌ها (CSV)",d2:"پیوندها (CSV)",d3:"همه با هم (JSON)",d4:"یادداشت دادگان",lic:"استفاده با ذکر منبع آزاد است. کد با مجوز MIT و دادگان، متن و طراحی با مجوز CC BY 4.0. موسیقی نسخه‌ی سفر مشمول این مجوزها نیست.",
+k1:"سفر",h1:"از دل علم",p1:"سفری سینمایی در شیپوری از نور روان. هر درخشش یک تولد است، هر تولد نُت‌های خودش را دارد و ضربان قلب در دهه‌های شلوغ تندتر می‌زند. در پایان می‌توانید دیدار بعدی را خودتان بسازید.",go1:"شروع سفر",
+k2:"نقشه",h2:"همه‌ی رشته‌ها، همه‌ی مسیرها",p2:"نقشه‌ای آرام و خوانا با خط زمان، فیلترها، تبار هر رشته، متنی درباره‌ی ایده و منبع تاریخ‌هایی که بررسی شده‌اند.",go2:"باز کردن نقشه",
+note:"این یک گزیده است، نه سرشماری. سال‌های تولد نمادین‌اند و پیوند والد و فرزند انتخاب ویراستارانه است. هر صفحه از یک فایل و بدون اینترنت هم اجرا می‌شود.",credit:"ایده و هدایت: مسعود زمانی"}};
+let L="en";try{const s=localStorage.getItem("pulse-lang");if(s==="fa"||s==="en")L=s}catch(_){}
+function apply(){document.documentElement.lang=L;document.documentElement.dir=L==="fa"?"rtl":"ltr";document.title=T[L].title;document.querySelectorAll("[data-t]").forEach(e=>e.textContent=T[L][e.dataset.t]);document.getElementById("lang").textContent=T[L].lang}
+document.getElementById("lang").onclick=()=>{L=L==="en"?"fa":"en";try{localStorage.setItem("pulse-lang",L)}catch(_){}apply()};apply();
+</script>
+</body>
+</html>

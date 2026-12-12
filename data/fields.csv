@@ -1,0 +1,55 @@
+﻿id,name_en,name_fa,kind,birth_year,family_id,family_en,family_fa,parents,parent_count,generation,moment_en,moment_fa,date_checked,source_title,source_url
+MATH,Mathematics,ریاضیات,root,,formal,Mathematics and information,ریاضیات و اطلاعات,,0,0,,,,,
+PHIL,Philosophy,فلسفه,root,,mind,Mind and intelligence,ذهن و هوش,,0,0,,,,,
+MED,Medicine,پزشکی,root,,life,Life sciences,علوم زیستی,,0,0,,,,,
+BIO,Biology,زیست‌شناسی,root,,life,Life sciences,علوم زیستی,,0,0,,,,,
+GEO,Geology,زمین‌شناسی,root,,earth,Earth and space,زمین و فضا,,0,0,,,,,
+CHEM,Chemistry,شیمی,root,,physical,Physical sciences,علوم فیزیکی,,0,0,,,,,
+ENG,Engineering,مهندسی,root,,eng,Engineering and computing,مهندسی و رایانش,,0,0,,,,,
+PHYS,Physics,فیزیک,root,,physical,Physical sciences,علوم فیزیکی,,0,0,,,,,
+ASTR,Astronomy,ستاره‌شناسی,root,,earth,Earth and space,زمین و فضا,,0,0,,,,,
+THERMO,Thermodynamics,ترمودینامیک,field,1824,physical,Physical sciences,علوم فیزیکی,PHYS;ENG,2,1,Carnot's theory of the heat engine,نظریه‌ی Carnot درباره‌ی موتور گرمایی,no,,
+ORGCHEM,Organic chemistry,شیمی آلی,field,1828,physical,Physical sciences,علوم فیزیکی,CHEM;BIO,2,1,"Wöhler makes urea, a molecule of life, in a lab",ساخت اوره در آزمایشگاه به دست Wöhler؛ مولکولی که تا آن روز فقط در بدن جانداران ساخته می‌شد,no,,
+LOGIC,Mathematical logic,منطق ریاضی,field,1854,formal,Mathematics and information,ریاضیات و اطلاعات,MATH;PHIL,2,1,Boole turns reasoning into algebra,تبدیل استدلال به جبر در کتاب Boole,no,,
+EVO,Evolutionary biology,زیست‌شناسی تکاملی,field,1859,life,Life sciences,علوم زیستی,BIO;GEO,2,1,Darwin publishes On the Origin of Species,انتشار «منشأ انواع» Darwin,no,,
+ASTROPHYS,Astrophysics,اخترفیزیک,field,1859,earth,Earth and space,زمین و فضا,PHYS;CHEM;ASTR,3,1,Kirchhoff and Bunsen read the Sun's chemistry in its light,خواندن ترکیب شیمیایی خورشید از نورش به دست Kirchhoff و Bunsen,no,,
+EM,Electromagnetism,الکترومغناطیس,field,1865,physical,Physical sciences,علوم فیزیکی,PHYS;MATH,2,1,"Maxwell unites electricity, magnetism and light",یکی شدن الکتریسیته، مغناطیس و نور در نظریه‌ی Maxwell,no,,
+STATMECH,Statistical mechanics,مکانیک آماری,field,1872,physical,Physical sciences,علوم فیزیکی,THERMO;MATH,2,2,Boltzmann explains heat with probability,توضیح گرما با احتمال در کار Boltzmann,no,,
+MICRO,Microbiology,میکروب‌شناسی,field,1876,life,Life sciences,علوم زیستی,BIO;MED;CHEM,3,1,Koch ties a microbe to a disease,پیوند دادن یک میکروب به یک بیماری در کار Koch,no,,
+PSY,Experimental psychology,روان‌شناسی تجربی,field,1879,mind,Mind and intelligence,ذهن و هوش,MED;PHIL,2,1,Wundt opens the first psychology lab,نخستین آزمایشگاه روان‌شناسی به دست Wundt,no,,
+EE,Electrical engineering,مهندسی برق,field,1882,eng,Engineering and computing,مهندسی و رایانش,EM;ENG,2,2,"First electrical engineering chair, Darmstadt, and first course, MIT",نخستین کرسی مهندسی برق در Darmstadt و نخستین دوره‌ی آن در MIT,yes,MIT EECS: departmental history,https://www.eecs.mit.edu/about/departmental-history
+PCHEM,Physical chemistry,شیمی‌فیزیک,field,1887,physical,Physical sciences,علوم فیزیکی,CHEM;PHYS;THERMO,3,2,First journal of physical chemistry,انتشار نخستین مجله‌ی شیمی‌فیزیک,yes,Book chapter on the history of physical chemistry (Springer),https://doi.org/10.1007/978-1-349-22362-6_13
+BIOCHEM,Biochemistry,بیوشیمی,field,1903,life,Life sciences,علوم زیستی,ORGCHEM;MED,2,2,Neuberg names biochemistry,نام‌گذاری بیوشیمی به دست Neuberg,yes,History of biochemistry (Wikipedia),https://en.wikipedia.org/wiki/History_of_biochemistry
+ELEC,Electronics,الکترونیک,field,1904,eng,Engineering and computing,مهندسی و رایانش,EE;PHYS,2,3,Fleming's vacuum-tube diode,دیود لامپ خلأ Fleming,no,,
+REL,Relativity,نسبیت,field,1905,physical,Physical sciences,علوم فیزیکی,EM;MATH,2,2,Einstein's special relativity,نسبیت خاص Einstein,no,,
+GEN,Genetics,ژنتیک,field,1905,life,Life sciences,علوم زیستی,EVO;BIO,2,2,Bateson names genetics,نام‌گذاری ژنتیک به دست Bateson,no,,
+NUC,Nuclear physics,فیزیک هسته‌ای,field,1911,physical,Physical sciences,علوم فیزیکی,PHYS;CHEM,2,1,Rutherford finds the atomic nucleus,کشف هسته‌ی اتم به دست Rutherford,no,,
+QM,Quantum mechanics,مکانیک کوانتومی,field,1925,physical,Physical sciences,علوم فیزیکی,PHYS;MATH;ASTROPHYS;STATMECH,4,3,Heisenberg's matrix mechanics,مکانیک ماتریسی Heisenberg,no,,
+STATS,Modern statistics,آمار نوین,field,1925,formal,Mathematics and information,ریاضیات و اطلاعات,MATH;GEN,2,3,Fisher's Statistical Methods for Research Workers,کتاب روش‌های آماری Fisher برای پژوهشگران,no,,
+QCHEM,Quantum chemistry,شیمی کوانتومی,field,1927,physical,Physical sciences,علوم فیزیکی,QM;PCHEM,2,4,Heitler and London explain the chemical bond,توضیح پیوند شیمیایی در کار Heitler و London,no,,
+CS,Computer science,علوم کامپیوتر,field,1936,formal,Mathematics and information,ریاضیات و اطلاعات,LOGIC;MATH,2,2,Turing defines computation,تعریف محاسبه در مقاله‌ی Turing,no,,
+MOLBIO,Molecular biology,زیست‌شناسی مولکولی,field,1938,life,Life sciences,علوم زیستی,BIOCHEM;GEN;QCHEM,3,5,Weaver names molecular biology,نام‌گذاری زیست‌شناسی مولکولی به دست Weaver,yes,Harvard VCP timeline: Warren Weaver,https://vcp.med.harvard.edu/timeline/weaver.html
+MODSYN,Modern synthesis,سنتز نوین تکاملی,field,1942,life,Life sciences,علوم زیستی,GEN;EVO;STATS,3,4,Huxley joins Darwin and Mendel,پیوند نظریه‌ی Darwin و وراثت Mendel در کتاب Huxley,no,,
+DIGCOMP,Digital computing,رایانش دیجیتال,field,1945,eng,Engineering and computing,مهندسی و رایانش,CS;ELEC,2,4,"ENIAC, the first general-purpose electronic computer",ENIAC، نخستین رایانه‌ی الکترونیکی همه‌منظوره,no,,
+SEMI,Semiconductor electronics,الکترونیک نیمه‌رسانا,field,1947,eng,Engineering and computing,مهندسی و رایانش,QM;ELEC,2,4,Bell Labs builds the transistor,ساخت ترانزیستور در Bell Labs,no,,
+CYB,Cybernetics,سایبرنتیک,field,1948,formal,Mathematics and information,ریاضیات و اطلاعات,MATH;EE;MED,3,3,Wiener: control in the animal and the machine,کتاب Wiener درباره‌ی کنترل در جاندار و ماشین,no,,
+INFO,Information theory,نظریه‌ی اطلاعات,field,1948,formal,Mathematics and information,ریاضیات و اطلاعات,MATH;EE;STATS,3,4,Shannon measures information,اندازه‌گیری اطلاعات در مقاله‌ی Shannon,no,,
+AI,Artificial intelligence,هوش مصنوعی,field,1956,mind,Mind and intelligence,ذهن و هوش,DIGCOMP;LOGIC;CYB;PSY,4,5,The Dartmouth workshop names the field,کارگاه Dartmouth و نام‌گذاری هوش مصنوعی,no,,
+SPACE,Space science,علوم فضایی,field,1957,earth,Earth and space,زمین و فضا,ASTR;ENG;PHYS,3,1,Sputnik reaches orbit,رسیدن Sputnik به مدار,no,,
+MATSCI,Materials science,علم مواد,field,1958,physical,Physical sciences,علوم فیزیکی,PHYS;CHEM;ENG,3,1,"First materials science department, Northwestern",نخستین دانشکده‌ی علم مواد در Northwestern,yes,Northwestern Materials Science and Engineering: quick facts,https://www.mccormick.northwestern.edu/materials-science/about/quick-facts.html
+ML,Machine learning,یادگیری ماشین,field,1959,mind,Mind and intelligence,ذهن و هوش,AI;STATS,2,6,Samuel's self-learning checkers program,برنامه‌ی چکرز خودآموز Samuel,no,,
+ROBOT,Robotics,رباتیک,field,1961,eng,Engineering and computing,مهندسی و رایانش,CYB;ENG;DIGCOMP,3,5,Unimate joins a factory line,ورود Unimate به خط تولید کارخانه,no,,
+NEURO,Neuroscience,علوم اعصاب,field,1962,life,Life sciences,علوم زیستی,MED;PSY;MOLBIO,3,6,Schmitt names neuroscience,نام‌گذاری علوم اعصاب به دست Schmitt,yes,Society for Neuroscience: history (sfn.org),https://www.sfn.org/about/history-of-sfn/1969-2019/introduction
+CLIMATE,Climate science,علوم اقلیم,field,1967,earth,Earth and space,زمین و فضا,GEO;PHYS;DIGCOMP,3,5,Manabe and Wetherald's climate model,مدل اقلیمی Manabe و Wetherald,yes,"Syukuro Manabe, Nobel Prize biography",https://www.nobelprize.org/prizes/physics/2021/manabe/biographical/
+NET,Computer networks,شبکه‌های کامپیوتری,field,1969,eng,Engineering and computing,مهندسی و رایانش,DIGCOMP;INFO,2,5,ARPANET sends its first message,نخستین پیام ARPANET,no,,
+BIOINF,Bioinformatics,بیوانفورماتیک,field,1970,life,Life sciences,علوم زیستی,MOLBIO;CS,2,6,Hogeweg and Hesper name bioinformatics,نام‌گذاری بیوانفورماتیک به دست Hogeweg و Hesper,yes,"Hogeweg, The roots of bioinformatics in theoretical biology (PubMed Central)",https://pmc.ncbi.nlm.nih.gov/articles/PMC3068925
+GENENG,Genetic engineering,مهندسی ژنتیک,field,1973,life,Life sciences,علوم زیستی,MOLBIO;MICRO;BIOCHEM,3,6,Cohen and Boyer make recombinant DNA,ساخت DNA نوترکیب به دست Cohen و Boyer,no,,
+NANO,Nanotechnology,نانوفناوری,field,1974,eng,Engineering and computing,مهندسی و رایانش,MATSCI;SEMI,2,5,Taniguchi names nanotechnology,نام‌گذاری نانوفناوری به دست Taniguchi,yes,Norio Taniguchi (Wikipedia),https://en.wikipedia.org/wiki/Norio_Taniguchi
+COGSCI,Cognitive science,علوم شناختی,field,1979,mind,Mind and intelligence,ذهن و هوش,PSY;AI;NEURO;PHIL,4,7,The Cognitive Science Society is founded,تأسیس انجمن علوم شناختی,yes,UC San Diego Cognitive Science: department history,https://cogsci.ucsd.edu/about/dept-history.html
+QC,Quantum computing,رایانش کوانتومی,field,1981,eng,Engineering and computing,مهندسی و رایانش,QM;CS;INFO,3,5,Feynman proposes quantum computers,پیشنهاد رایانه‌ی کوانتومی از سوی Feynman,no,,
+GENOMICS,Genomics,ژنومیک,field,1986,life,Life sciences,علوم زیستی,MOLBIO;BIOINF;GENENG,3,7,Roderick names genomics,نام‌گذاری ژنومیک به دست Roderick,yes,Article on how the word genomics was coined (PubMed Central),https://pmc.ncbi.nlm.nih.gov/articles/PMC2392988
+SYNBIO,Synthetic biology,زیست‌شناسی مصنوعی,field,2000,life,Life sciences,علوم زیستی,GENENG;ELEC,2,7,The first synthetic gene circuits,نخستین مدارهای ژنی مصنوعی,yes,Article on the origins of synthetic biology (PubMed Central),https://pmc.ncbi.nlm.nih.gov/articles/PMC7513697
+DL,Deep learning,یادگیری عمیق,field,2012,mind,Mind and intelligence,ذهن و هوش,ML;NEURO;SEMI,3,7,AlexNet wins ImageNet,برنده شدن AlexNet در ImageNet,no,,
+CRISPR,Genome editing,ویرایش ژنوم,field,2012,life,Life sciences,علوم زیستی,MICRO;GENENG;GENOMICS,3,8,CRISPR-Cas9 becomes a programmable tool,تبدیل CRISPR-Cas9 به ابزاری برنامه‌پذیر,no,,
+GENAI,Generative AI,هوش مصنوعی مولد,field,2017,mind,Mind and intelligence,ذهن و هوش,DL;NET,2,8,The Transformer architecture,معماری Transformer,no,,
+AIBIO,AI for biology,هوش مصنوعی برای زیست‌شناسی,field,2020,mind,Mind and intelligence,ذهن و هوش,DL;MOLBIO;BIOINF,3,8,AlphaFold predicts protein structures,پیش‌بینی ساختار پروتئین با AlphaFold,no,,

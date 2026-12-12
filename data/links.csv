@@ -1,0 +1,115 @@
+﻿parent_id,parent_en,child_id,child_en,child_year,parent_family,child_family,cross_family
+PHYS,Physics,THERMO,Thermodynamics,1824,physical,physical,no
+ENG,Engineering,THERMO,Thermodynamics,1824,eng,physical,yes
+CHEM,Chemistry,ORGCHEM,Organic chemistry,1828,physical,physical,no
+BIO,Biology,ORGCHEM,Organic chemistry,1828,life,physical,yes
+MATH,Mathematics,LOGIC,Mathematical logic,1854,formal,formal,no
+PHIL,Philosophy,LOGIC,Mathematical logic,1854,mind,formal,yes
+PHYS,Physics,ASTROPHYS,Astrophysics,1859,physical,earth,yes
+CHEM,Chemistry,ASTROPHYS,Astrophysics,1859,physical,earth,yes
+ASTR,Astronomy,ASTROPHYS,Astrophysics,1859,earth,earth,no
+BIO,Biology,EVO,Evolutionary biology,1859,life,life,no
+GEO,Geology,EVO,Evolutionary biology,1859,earth,life,yes
+PHYS,Physics,EM,Electromagnetism,1865,physical,physical,no
+MATH,Mathematics,EM,Electromagnetism,1865,formal,physical,yes
+THERMO,Thermodynamics,STATMECH,Statistical mechanics,1872,physical,physical,no
+MATH,Mathematics,STATMECH,Statistical mechanics,1872,formal,physical,yes
+BIO,Biology,MICRO,Microbiology,1876,life,life,no
+MED,Medicine,MICRO,Microbiology,1876,life,life,no
+CHEM,Chemistry,MICRO,Microbiology,1876,physical,life,yes
+MED,Medicine,PSY,Experimental psychology,1879,life,mind,yes
+PHIL,Philosophy,PSY,Experimental psychology,1879,mind,mind,no
+EM,Electromagnetism,EE,Electrical engineering,1882,physical,eng,yes
+ENG,Engineering,EE,Electrical engineering,1882,eng,eng,no
+CHEM,Chemistry,PCHEM,Physical chemistry,1887,physical,physical,no
+PHYS,Physics,PCHEM,Physical chemistry,1887,physical,physical,no
+THERMO,Thermodynamics,PCHEM,Physical chemistry,1887,physical,physical,no
+ORGCHEM,Organic chemistry,BIOCHEM,Biochemistry,1903,physical,life,yes
+MED,Medicine,BIOCHEM,Biochemistry,1903,life,life,no
+EE,Electrical engineering,ELEC,Electronics,1904,eng,eng,no
+PHYS,Physics,ELEC,Electronics,1904,physical,eng,yes
+EM,Electromagnetism,REL,Relativity,1905,physical,physical,no
+MATH,Mathematics,REL,Relativity,1905,formal,physical,yes
+EVO,Evolutionary biology,GEN,Genetics,1905,life,life,no
+BIO,Biology,GEN,Genetics,1905,life,life,no
+PHYS,Physics,NUC,Nuclear physics,1911,physical,physical,no
+CHEM,Chemistry,NUC,Nuclear physics,1911,physical,physical,no
+MATH,Mathematics,STATS,Modern statistics,1925,formal,formal,no
+GEN,Genetics,STATS,Modern statistics,1925,life,formal,yes
+PHYS,Physics,QM,Quantum mechanics,1925,physical,physical,no
+MATH,Mathematics,QM,Quantum mechanics,1925,formal,physical,yes
+ASTROPHYS,Astrophysics,QM,Quantum mechanics,1925,earth,physical,yes
+STATMECH,Statistical mechanics,QM,Quantum mechanics,1925,physical,physical,no
+QM,Quantum mechanics,QCHEM,Quantum chemistry,1927,physical,physical,no
+PCHEM,Physical chemistry,QCHEM,Quantum chemistry,1927,physical,physical,no
+LOGIC,Mathematical logic,CS,Computer science,1936,formal,formal,no
+MATH,Mathematics,CS,Computer science,1936,formal,formal,no
+BIOCHEM,Biochemistry,MOLBIO,Molecular biology,1938,life,life,no
+GEN,Genetics,MOLBIO,Molecular biology,1938,life,life,no
+QCHEM,Quantum chemistry,MOLBIO,Molecular biology,1938,physical,life,yes
+GEN,Genetics,MODSYN,Modern synthesis,1942,life,life,no
+EVO,Evolutionary biology,MODSYN,Modern synthesis,1942,life,life,no
+STATS,Modern statistics,MODSYN,Modern synthesis,1942,formal,life,yes
+CS,Computer science,DIGCOMP,Digital computing,1945,formal,eng,yes
+ELEC,Electronics,DIGCOMP,Digital computing,1945,eng,eng,no
+QM,Quantum mechanics,SEMI,Semiconductor electronics,1947,physical,eng,yes
+ELEC,Electronics,SEMI,Semiconductor electronics,1947,eng,eng,no
+MATH,Mathematics,CYB,Cybernetics,1948,formal,formal,no
+EE,Electrical engineering,CYB,Cybernetics,1948,eng,formal,yes
+MED,Medicine,CYB,Cybernetics,1948,life,formal,yes
+MATH,Mathematics,INFO,Information theory,1948,formal,formal,no
+EE,Electrical engineering,INFO,Information theory,1948,eng,formal,yes
+STATS,Modern statistics,INFO,Information theory,1948,formal,formal,no
+DIGCOMP,Digital computing,AI,Artificial intelligence,1956,eng,mind,yes
+LOGIC,Mathematical logic,AI,Artificial intelligence,1956,formal,mind,yes
+CYB,Cybernetics,AI,Artificial intelligence,1956,formal,mind,yes
+PSY,Experimental psychology,AI,Artificial intelligence,1956,mind,mind,no
+ASTR,Astronomy,SPACE,Space science,1957,earth,earth,no
+ENG,Engineering,SPACE,Space science,1957,eng,earth,yes
+PHYS,Physics,SPACE,Space science,1957,physical,earth,yes
+PHYS,Physics,MATSCI,Materials science,1958,physical,physical,no
+CHEM,Chemistry,MATSCI,Materials science,1958,physical,physical,no
+ENG,Engineering,MATSCI,Materials science,1958,eng,physical,yes
+AI,Artificial intelligence,ML,Machine learning,1959,mind,mind,no
+STATS,Modern statistics,ML,Machine learning,1959,formal,mind,yes
+CYB,Cybernetics,ROBOT,Robotics,1961,formal,eng,yes
+ENG,Engineering,ROBOT,Robotics,1961,eng,eng,no
+DIGCOMP,Digital computing,ROBOT,Robotics,1961,eng,eng,no
+MED,Medicine,NEURO,Neuroscience,1962,life,life,no
+PSY,Experimental psychology,NEURO,Neuroscience,1962,mind,life,yes
+MOLBIO,Molecular biology,NEURO,Neuroscience,1962,life,life,no
+GEO,Geology,CLIMATE,Climate science,1967,earth,earth,no
+PHYS,Physics,CLIMATE,Climate science,1967,physical,earth,yes
+DIGCOMP,Digital computing,CLIMATE,Climate science,1967,eng,earth,yes
+DIGCOMP,Digital computing,NET,Computer networks,1969,eng,eng,no
+INFO,Information theory,NET,Computer networks,1969,formal,eng,yes
+MOLBIO,Molecular biology,BIOINF,Bioinformatics,1970,life,life,no
+CS,Computer science,BIOINF,Bioinformatics,1970,formal,life,yes
+MOLBIO,Molecular biology,GENENG,Genetic engineering,1973,life,life,no
+MICRO,Microbiology,GENENG,Genetic engineering,1973,life,life,no
+BIOCHEM,Biochemistry,GENENG,Genetic engineering,1973,life,life,no
+MATSCI,Materials science,NANO,Nanotechnology,1974,physical,eng,yes
+SEMI,Semiconductor electronics,NANO,Nanotechnology,1974,eng,eng,no
+PSY,Experimental psychology,COGSCI,Cognitive science,1979,mind,mind,no
+AI,Artificial intelligence,COGSCI,Cognitive science,1979,mind,mind,no
+NEURO,Neuroscience,COGSCI,Cognitive science,1979,life,mind,yes
+PHIL,Philosophy,COGSCI,Cognitive science,1979,mind,mind,no
+QM,Quantum mechanics,QC,Quantum computing,1981,physical,eng,yes
+CS,Computer science,QC,Quantum computing,1981,formal,eng,yes
+INFO,Information theory,QC,Quantum computing,1981,formal,eng,yes
+MOLBIO,Molecular biology,GENOMICS,Genomics,1986,life,life,no
+BIOINF,Bioinformatics,GENOMICS,Genomics,1986,life,life,no
+GENENG,Genetic engineering,GENOMICS,Genomics,1986,life,life,no
+GENENG,Genetic engineering,SYNBIO,Synthetic biology,2000,life,life,no
+ELEC,Electronics,SYNBIO,Synthetic biology,2000,eng,life,yes
+ML,Machine learning,DL,Deep learning,2012,mind,mind,no
+NEURO,Neuroscience,DL,Deep learning,2012,life,mind,yes
+SEMI,Semiconductor electronics,DL,Deep learning,2012,eng,mind,yes
+MICRO,Microbiology,CRISPR,Genome editing,2012,life,life,no
+GENENG,Genetic engineering,CRISPR,Genome editing,2012,life,life,no
+GENOMICS,Genomics,CRISPR,Genome editing,2012,life,life,no
+DL,Deep learning,GENAI,Generative AI,2017,mind,mind,no
+NET,Computer networks,GENAI,Generative AI,2017,eng,mind,yes
+DL,Deep learning,AIBIO,AI for biology,2020,mind,mind,no
+MOLBIO,Molecular biology,AIBIO,AI for biology,2020,life,mind,yes
+BIOINF,Bioinformatics,AIBIO,AI for biology,2020,life,mind,yes

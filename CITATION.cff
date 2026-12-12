@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this dataset or these visualisations, please cite them as below."
+title: "The Pulse of Science: convergence and divergence of scientific fields, 1820 to 2026"
+abstract: "An editorial dataset and two interactive visualisations of 45 scientific fields that were born where older fields met (convergence) and then fed later fields (divergence), starting from nine old disciplines."
+authors:
+  - family-names: Zamani
+    given-names: Masoud
+version: 1.0.0
+date-released: 2026-12-12
+url: "https://masoudz.github.io/pulse-of-science/"
+repository-code: "https://github.com/Masoudz/pulse-of-science"
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - history of science
+  - convergence
+  - divergence
+  - interdisciplinarity
+  - data visualisation
